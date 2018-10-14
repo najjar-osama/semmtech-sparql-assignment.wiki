@@ -53,30 +53,16 @@ Creating/updating queries will also cause to populate `state.queries` & `state.r
     {
       id: 'get-2-americana',
       name: 'Get  2 Americanaaa!',
-      description: 'Donec enim diam vulputate ut pharetra sit amet aliquam id. Amet luctus venenatis lectus magna. Eget egestas purus viverra accumsan in nisl nisi.',
+      description: 'Donec enim diam vulputate ut pharetra sit amet aliquam id.',
       creator: 'John Doe',
-      query: 'PREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX pizza: <http://www.co-ode.org/ontologies/pizza/pizza.owl#>\nselect ?name ?description ?pizza\nwhere { \n    ?pizza a owl:Class .\n    ?pizza rdfs:subClassOf+ pizza:Pizza .\n    ?pizza rdfs:label ?name .\n    optional { ?pizza rdfs:comment ?description } .\n} \norder by ?name\n\nlimit 2'
+      query: '### some query'
     },
-    {
-      id: 'mozzarela-query',
-      name: 'Mozzarela Query..',
-      description: ' Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
-      creator: 'Osama Najjar',
-      query: 'PREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX pizza: <http://www.co-ode.org/ontologies/pizza/pizza.owl#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nselect ?name ?topping\nwhere { \n    ?class owl:onProperty pizza:hasTopping .\n    ?class owl:someValuesFrom ?topping .\n    ?pizza rdfs:subClassOf ?class . \n    ?pizza rdfs:label ?name .\n}\norder by ?name\n\nlimit 1'
-    },
-    {
-      id: 'my-random-query',
-      name: 'My Very First Query!',
-      description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.',
-      creator: 'Osama Najjar',
-      query: '### Your awesome SPARQL query goes here! \n### Excute the query, Satisfied? Save it!\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX pizza: <http://www.co-ode.org/ontologies/pizza/pizza.owl#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nselect ?name ?topping\nwhere { \n    ?class owl:onProperty pizza:hasTopping .\n    ?class owl:someValuesFrom ?topping .\n    ?pizza rdfs:subClassOf ?class . \n    ?pizza rdfs:label ?name .\n}\norder by ?name\n\nlimit 3'
-    },
-    {
-      id: 'twenty-or-more-of-pizzas',
-      name: 'Twenty or more  Of Pizzas\'',
-      description: 'Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Justo nec ultrices dui sapien eget mi proin sed. Donec enim diam vulputate ut pharetra sit amet aliquam id. Amet luctus venenatis lectus magna. Eget egestas purus viverra accumsan in nisl nisi.',
-      creator: 'Jenny Doe',
-      query: 'PREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX pizza: <http://www.co-ode.org/ontologies/pizza/pizza.owl#>\nselect ?name ?description ?pizza\nwhere { \n    ?pizza a owl:Class .\n    ?pizza rdfs:subClassOf+ pizza:Pizza .\n    ?pizza rdfs:label ?name .\n    optional { ?pizza rdfs:comment ?description } .\n} \norder by ?name'
+    { 
+      id: 'get-3-americana',
+      name: 'Get  3 Americanaaa!',
+      description: 'Donec enim diam vulputate ut pharetra sit amet aliquam id.',
+      creator: 'Jeny Doe',
+      query: '### some query'
     }
   ],
   filters: {
@@ -86,7 +72,7 @@ Creating/updating queries will also cause to populate `state.queries` & `state.r
   },
   requestStatus: {
     status: 'SUCCESS',
-    message: 'Retrieved 4 Queries Successfully.',
+    message: 'Retrieved 2 Queries Successfully.',
     error: null
   }
 }
